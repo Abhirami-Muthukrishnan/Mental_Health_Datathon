@@ -1,0 +1,28 @@
+Sample questions to ask the Chatbot:
+
+General Mental Health
+---------------------
+What are the main mental health challenges in Canada?
+What are the three pillars of change for improving youth mental health?
+How do social supports affect mental health outcomes?
+Why do some groups avoid using formal mental health services?
+How do negative social interactions affect mental health?
+
+2SLGBTQIA+ Mental Health
+------------------------
+What barriers do 2SLGBTQIA+ individuals face in accessing mental health care?
+How do 2SLGBTQIA+ individuals describe their mental health during the pandemic?
+What percentage of 2SLGBTQIA+ individuals reported suicidal ideation?
+Is there a gap in formal care for marginalized groups?
+
+Youth & Risk Factors
+--------------------
+What percentage of Canadian youth reported suicidal ideation?
+How has youth mental health changed between 2015 and 2020?
+What populations of youth face higher mental health support needs?
+How do social relationships influence mental health outcomes?
+
+Alcohol & Substance Use
+-----------------------
+How does alcohol consumption affect mental health in young people?
+What did MHRC find about the connection between alcohol use and suicide risk?
